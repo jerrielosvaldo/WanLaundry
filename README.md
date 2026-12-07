@@ -1,1 +1,1 @@
-# Wan-Laundry.co-
+# WanLaundry
